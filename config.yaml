@@ -1,0 +1,25 @@
+# COLMAP + DeepLab
+
+project:
+  name: hd_map_reconstruction
+  output_dir: ./results
+
+data:
+  image_dir: ./data/raw/images
+
+colmap:
+  binary: C:\Program Files\colmap-x64-windows-nocuda\bin\colmap.exe
+  workspace: ./data/colmap
+  camera_model: PINHOLE
+  matching_method: sequential
+  overlap: 10
+  run_dense: false
+
+deeplab:
+  model: deeplabv3_resnet101
+  device: cpu
+  batch_size: 4
+
+fusion:
+  output_ply: ./results/semantic_map.ply
+  min_track_length: 2

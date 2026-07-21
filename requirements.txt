@@ -1,0 +1,8 @@
+# 核心依赖
+torch>=1.9.0
+torchvision>=0.10.0
+numpy>=1.20.0
+PyYAML>=5.4
+Pillow>=8.0
+opencv-python>=4.5
+requests>=2.25
